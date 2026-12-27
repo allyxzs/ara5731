@@ -1,0 +1,10 @@
+name: ara5731
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Personal Backup Organizer — personal backup organizer with cards, collections, records and shared responsibilities (ARA 5731, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5731:
+    main: src/main.cr
